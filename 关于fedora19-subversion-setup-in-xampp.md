@@ -18,4 +18,7 @@ terminal中执行：sudo /opt/lamp/lamp start
    http://127.0.0.1/legmall/star-law/web/  web目录下的index.php无法读取，
    页面显示An internal server error occurred.这个是权限问题，把项目权限更改为777
 
+3, 打开本地项目，出现网站所有页面都是404 NOT FOUND?
+   应该先查看apache，mysql是否启动，再查看是否是权限问题，如果是mysql is not running,执行$ ps aux|grep mysql
+   查看占用端口，sudo systemctl stop mysql 停止端口，再重新启动所有端口
 ```
